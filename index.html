@@ -475,7 +475,17 @@
         height: 240px;
       }
     }
-  </style>
+   
+    .rosca-promo {padding:24px 22px;background:#fff6ec}
+    .rosca-banner {max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;overflow:hidden;background:#fff;border-radius:12px;box-shadow:var(--soft-shadow)}
+    .rosca-art {width:100%;height:auto;display:block;background:#f9e4cd}
+    .rosca-copy {padding:clamp(24px,5vw,52px)}
+    .rosca-copy h2 {font-size:clamp(30px,4vw,48px);line-height:1.05;color:#9f327b;margin:8px 0 14px}
+    .rosca-copy p {color:var(--coffee);margin:0 0 20px}
+    .rosca-kicker {font-size:13px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#9f327b}
+    .rosca-copy .btn {background:#9f327b}
+    @media(max-width:650px){.rosca-banner{grid-template-columns:1fr}.rosca-art{max-height:220px}.rosca-promo{padding:16px 18px}}
+</style>
 </head>
 
 <body>
@@ -495,6 +505,16 @@
   </header>
 
   <main>
+    <section class="rosca-promo" aria-label="Rosca de Reyes seasonal promotion">
+<div class="rosca-banner">
+<svg class="rosca-art" viewBox="0 0 480 300" role="img" aria-label="Illustration of traditional Rosca de Reyes with colorful candied fruit" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="bread"><stop stop-color="#f8c66d"/><stop offset=".72" stop-color="#d99039"/><stop offset="1" stop-color="#9c4d20"/></radialGradient></defs>
+<rect width="480" height="300" fill="#f9e4cd"/><ellipse cx="240" cy="164" rx="205" ry="120" fill="#fffaf2"/><ellipse cx="240" cy="165" rx="185" ry="100" fill="#6f4433" opacity=".15"/>
+<path d="M240 35a195 115 0 1 0 0 230a195 115 0 1 0 0-230 M240 96a94 54 0 1 1 0 108a94 54 0 1 1 0-108" fill="url(#bread)" fill-rule="evenodd"/>
+<ellipse cx="377.90319486279725" cy="175.3393935387457" rx="24" ry="13" fill="#f9dfaa" transform="rotate(18 377.90319486279725 175.3393935387457)"/><ellipse cx="240" cy="232" rx="24" ry="13" fill="#f9dfaa" transform="rotate(90 240 232)"/><ellipse cx="102.09680513720275" cy="175.3393935387457" rx="24" ry="13" fill="#f9dfaa" transform="rotate(162 102.09680513720275 175.3393935387457)"/><ellipse cx="154.77113841759137" cy="83.66060646125432" rx="24" ry="13" fill="#f9dfaa" transform="rotate(234 154.77113841759137 83.66060646125432)"/><ellipse cx="325.22886158240857" cy="83.6606064612543" rx="24" ry="13" fill="#f9dfaa" transform="rotate(306 325.22886158240857 83.6606064612543)"/><rect x="375" y="128" width="20" height="44" rx="5" fill="#b82d37" stroke="#fff" stroke-opacity=".2" transform="rotate(90 385 150)"/><rect x="347.3074641843674" y="176.1983906879828" width="20" height="44" rx="5" fill="#528348" stroke="#fff" stroke-opacity=".2" transform="rotate(126 357.3074641843674 198.1983906879828)"/><rect x="274.8074641843674" y="205.9866343362026" width="20" height="44" rx="5" fill="#e3a23b" stroke="#fff" stroke-opacity=".2" transform="rotate(162 284.8074641843674 227.9866343362026)"/><rect x="185.19253581563265" y="205.9866343362026" width="20" height="44" rx="5" fill="#b82d37" stroke="#fff" stroke-opacity=".2" transform="rotate(198 195.19253581563265 227.9866343362026)"/><rect x="112.69253581563264" y="176.1983906879828" width="20" height="44" rx="5" fill="#528348" stroke="#fff" stroke-opacity=".2" transform="rotate(234 122.69253581563264 198.1983906879828)"/><rect x="85" y="128" width="20" height="44" rx="5" fill="#e3a23b" stroke="#fff" stroke-opacity=".2" transform="rotate(270 95 150)"/><rect x="112.69253581563261" y="79.8016093120172" width="20" height="44" rx="5" fill="#b82d37" stroke="#fff" stroke-opacity=".2" transform="rotate(306 122.69253581563261 101.8016093120172)"/><rect x="185.1925358156326" y="50.013365663797416" width="20" height="44" rx="5" fill="#528348" stroke="#fff" stroke-opacity=".2" transform="rotate(342 195.1925358156326 72.01336566379742)"/><rect x="274.80746418436735" y="50.0133656637974" width="20" height="44" rx="5" fill="#e3a23b" stroke="#fff" stroke-opacity=".2" transform="rotate(378 284.80746418436735 72.0133656637974)"/><rect x="347.30746418436735" y="79.80160931201718" width="20" height="44" rx="5" fill="#b82d37" stroke="#fff" stroke-opacity=".2" transform="rotate(414 357.30746418436735 101.80160931201718)"/>
+</svg>
+<div class="rosca-copy"><span class="rosca-kicker">Seasonal special · Pre-orders open</span><h2>Rosca de Reyes 2027</h2><p>Celebrate Three Kings Day with our traditional Mexican Rosca de Reyes. Available in three sizes. Pickup January 4–10 in Ottawa.</p><a class="btn" href="/rosca">Order here / Ordena aquí</a></div>
+</div></section>
     <section class="hero">
       <div class="hero-content">
         <span class="eyebrow">Mexican bakery in Ottawa</span>
